@@ -53,11 +53,11 @@ for s in tools/check_*.py; do python "$s" || echo "FAIL $s"; done
 
 | 文档 | 定位 | 状态 |
 |---|---|---|
-| [`readme.md`](blob/mainreadme.md) | 对外门面：功能清单、构建部署、更新日志（514 行） | **权威**，每版必更新 |
-| [`美术规范.md`](blob/main美术规范.md) | 建模/贴图/UV/命名/pivot/自检的唯一技术标准 | **权威** |
-| [`NOTICE.md`](blob/mainNOTICE.md) | 第三方署名、许可边界、可复现构建环境、开源对照清单 | **权威** |
+| [`readme.md`](blob/main/readme.md) | 对外门面：功能清单、构建部署、更新日志（514 行） | **权威**，每版必更新 |
+| [`美术规范.md`](blob/main/美术规范.md) | 建模/贴图/UV/命名/pivot/自检的唯一技术标准 | **权威** |
+| [`NOTICE.md`](blob/main/NOTICE.md) | 第三方署名、许可边界、可复现构建环境、开源对照清单 | **权威** |
 | [`art/<功能>/DELIVERY.md`](blob/main/art) | 每轮交付的台账：资产、几何/贴图/动画数字、真源脚本、门禁结果、不变量、踩坑 | **权威**，交付时写 |
-| [`Agent.md`](blob/mainAgent.md) | 通用建模 Agent 提示词（含「本项目落地方式」对照表） | 参考；内含过期内容，见 09 |
+| [`Agent.md`](blob/main/Agent.md) | 通用建模 Agent 提示词（含「本项目落地方式」对照表） | 参考；内含过期内容，见 09 |
 | `Agent_Java.md（GeckoLib · Java 版）.md` | 同上，偏 Java/GeckoLib 侧 | 参考；内含过期内容，见 09 |
 | `meishu.md` | 另一份「TaCZ 风格」美术规范（纯文本，无标题层级） | 参考；与 `美术规范.md` 不一致时以后者为准 |
 | `mod.toml`（根目录） | 旧工具链残留，`mod_version` 停在 `1.1.5` | **已废弃**，见 09 |

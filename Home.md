@@ -18,9 +18,9 @@ Forge 1.20.1 末日僵尸模组的开发手册。目标读者是**下一个要�
 ./gradlew clean build cleanJar borrowedPack
 
 # 2) 部署到本地游戏实例（自升版号 → 构建 → 三向对账 → 探锁部署）
-python tools/_deploy_140.py            # 当前最新；每版一个脚本，见「07 出货与版本管理」
+python tools/_deploy_173.py            # 当前最新；每版一个脚本，见「07 出货与版本管理」
 
-# 3) 改过模型/贴图/动画/资源接线 → 门禁必须全绿（13 个脚本，判据是退出码）
+# 3) 改过模型/贴图/动画/资源接线 → 门禁必须全绿（16 个脚本，判据是退出码）
 for s in tools/check_*.py; do python "$s" || echo "FAIL $s"; done
 ```
 
@@ -52,7 +52,7 @@ for s in tools/check_*.py; do python "$s" || echo "FAIL $s"; done
 
 | 文档 | 定位 | 状态 |
 |---|---|---|
-| [`readme.md`](https://github.com/SevenZeroMeowTeam/apocalypse_zombies/blob/main/readme.md) | 对外门面：功能清单、构建部署、更新日志（514 行） | **权威**，每版必更新 |
+| [`readme.md`](https://github.com/SevenZeroMeowTeam/apocalypse_zombies/blob/main/readme.md) | 对外门面：功能清单、构建部署、更新日志（每版必写） | **权威**，每版必更新 |
 | [`美术规范.md`](https://github.com/SevenZeroMeowTeam/apocalypse_zombies/blob/main/美术规范.md) | 建模/贴图/UV/命名/pivot/自检的唯一技术标准 | **权威** |
 | [`NOTICE.md`](https://github.com/SevenZeroMeowTeam/apocalypse_zombies/blob/main/NOTICE.md) | 第三方署名、许可边界、可复现构建环境、开源对照清单 | **权威** |
 | [`art/<功能>/DELIVERY.md`](https://github.com/SevenZeroMeowTeam/apocalypse_zombies/blob/main/art) | 每轮交付的台账：资产、几何/贴图/动画数字、真源脚本、门禁结果、不变量、踩坑 | **权威**，交付时写 |
